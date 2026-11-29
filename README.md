@@ -6,7 +6,7 @@ OmgManager is a Windows desktop application for managing OMGAUDIO music librarie
 
 **[简体中文](README.zh-CN.md)** · **[Installation guide](docs/installation.md)** · **[Releases](https://github.com/kevinchan668/OmgManager/releases)** · **[OMGAUDIO research](docs/research/README.md)**
 
-> **Distribution status:** OmgManager V9.3.13 is available as a binary release. The application's source code is **not publicly available at this stage**. This is an independent, unofficial project, not endorsed by Sony.
+> **Distribution status:** OmgManager V9.3.15 is being prepared for public distribution; the latest published GitHub binary is still V9.3.13 until the new release asset is uploaded. The application's source code is **not publicly available at this stage**. This is an independent, unofficial project, not endorsed by Sony.
 
 ## Why OmgManager is different
 
@@ -43,7 +43,7 @@ OmgManager is more than a tool for copying music onto a Walkman. It is designed 
 
 ![OmgManager music library main window](assets/screenshots/02%20Music%20Library.jpg)
 
-*The main music library view. Screenshot captured from V9.3.12; the current binary release is V9.3.13.*
+*The main music library view. Screenshot captured from V9.3.12; UI images have not yet been updated for V9.3.15.*
 
 ### Playlist editing and M3U import
 
@@ -59,7 +59,7 @@ Browse the [complete, main-interface-first screenshot gallery](docs/screenshots.
 
 ## Download and install
 
-**Current release: V9.3.13.** Download the official ZIP from [GitHub Releases](https://github.com/kevinchan668/OmgManager/releases/tag/v9.3.13). The desktop application targets Windows and .NET Framework 4.8.
+**Upcoming version: V9.3.15.** The V9.3.15 download will be available on [GitHub Releases](https://github.com/kevinchan668/OmgManager/releases) after its release asset is uploaded. **Currently available public download: [V9.3.13](https://github.com/kevinchan668/OmgManager/releases/tag/v9.3.13).** The desktop application targets Windows and .NET Framework 4.8.
 
 1. Extract the distribution into a writable folder.
 2. Launch `OmgManager.exe`.
@@ -68,7 +68,7 @@ Browse the [complete, main-interface-first screenshot gallery](docs/screenshots.
 
 ### MP3 by default — optional ATRAC encoding
 
-The official V9.3.13 ZIP **does not include `psp_at3tool.exe`**. MP3 conversion and unrelated music-management functions do not require it. ATRAC encoding becomes available only when a compatible encoder is detected.
+The currently published V9.3.13 ZIP **does not include `psp_at3tool.exe`**. Check the V9.3.15 package contents after upload; the Sony ATRAC encoder is optional and not provided by this project. MP3 conversion and unrelated music-management functions do not require it. ATRAC encoding becomes available only when a compatible encoder is detected.
 
 If you lawfully possess a compatible Sony encoder, put it at `OmgManager/Tool/psp_at3tool.exe` and restart the application:
 
