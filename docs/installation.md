@@ -1,8 +1,8 @@
-# Install OmgManager V9.3.13
+# Install OmgManager — V9.3.15 release preparation
 
 ## Download
 
-The intended public distribution is a precompiled ZIP attached to the project's [GitHub Releases](https://github.com/kevinchan668/OmgManager/releases). If no release is visible, the binary has **not yet been published here**.
+**V9.3.15 is being prepared for upload.** When its binary-only ZIP is attached to [GitHub Releases](https://github.com/kevinchan668/OmgManager/releases), download it there. Until then, the latest available public download is [V9.3.13](https://github.com/kevinchan668/OmgManager/releases/tag/v9.3.13). Do not assume the V9.3.15 asset exists before it appears in Releases.
 
 OmgManager is designed for Windows and .NET Framework 4.8. Extract the ZIP to a normal writable directory, keep its folder structure intact, and launch `OmgManager.exe`.
 
