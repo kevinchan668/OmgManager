@@ -6,7 +6,7 @@ OmgManager 是面向部分经典 Sony Network Walkman 的 Windows 桌面应用�
 
 **[English](README.md)** · **[安装说明](docs/installation.md)** · **[版本下载](https://github.com/kevinchan668/OmgManager/releases)** · **[英文 OMGAUDIO 研究](docs/research/README.md)**
 
-> **公开范围：** 本阶段已提供 V9.3.13 可执行程序和技术文档，**暂不公开应用源代码**。OmgManager 为独立非官方项目，与 Sony 无隶属关系。
+> **公开范围：** 正在准备 V9.3.15 的公开发布；GitHub 当前已提供 V9.3.13 可执行程序和技术文档，**暂不公开应用源代码**。OmgManager 为独立非官方项目，与 Sony 无隶属关系。
 
 ## OmgManager 的独特优势
 
@@ -43,7 +43,7 @@ OmgManager 不只是向 Walkman 传输歌曲，而是能够围绕**播放器内�
 
 ![OmgManager 音乐库主界面](assets/screenshots/02%20Music%20Library.jpg)
 
-*音乐库主界面。截图采集自 V9.3.12，当前正式发布的应用版本为 V9.3.13。*
+*音乐库主界面截图采集自 V9.3.12，尚未更新为 V9.3.15 的界面截图。*
 
 ### 播放列表、M3U 导入与音乐导出
 
@@ -59,13 +59,13 @@ OmgManager 不只是向 Walkman 传输歌曲，而是能够围绕**播放器内�
 
 ## 下载及安装
 
-当前正式发布版本为 **V9.3.13**。请从 [GitHub Releases](https://github.com/kevinchan668/OmgManager/releases/tag/v9.3.13) 下载 ZIP，解压后运行 `OmgManager.exe`。运行环境为 Windows 与 .NET Framework 4.8。
+**即将公开的版本：V9.3.15。** 上传并发布附件后，可在 [GitHub Releases](https://github.com/kevinchan668/OmgManager/releases) 下载。目前 GitHub **仍可下载的正式版本为 [V9.3.13](https://github.com/kevinchan668/OmgManager/releases/tag/v9.3.13)**。解压 ZIP 后运行 `OmgManager.exe`，运行环境为 Windows 与 .NET Framework 4.8。
 
 **修改、删除、导入或修复之前，请完整备份设备上的 OMGAUDIO 文件夹。**
 
 ### MP3 默认可用，ATRAC 编码器需要用户自行配置
 
-**V9.3.13 发布包不包含 `psp_at3tool.exe`。**无需该文件即可使用 MP3 转码与不依赖 Sony 编码器的其他功能。只有检测到兼容编码器时才开放 ATRAC 转码。
+**目前公开的 V9.3.13 发布包不包含 `psp_at3tool.exe`；V9.3.15 上传后请以实际附件内容为准。** OmgManager 项目不提供 Sony 专有 ATRAC 编码器。无需该工具即可使用 MP3 转码与不依赖 Sony 编码器的其他功能。只有检测到兼容编码器时才开放 ATRAC 转码。
 
 合法持有对应工具的用户，可自行将文件放入 `OmgManager/Tool/psp_at3tool.exe`，然后重启程序。
 
