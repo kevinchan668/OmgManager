@@ -1,6 +1,6 @@
 # OmgManager — Screenshot Gallery
 
-These are **authentic V9.3.12 UI screenshots**. The V9.3.15 binary archive has been verified and is awaiting a published GitHub Release; the currently available GitHub binary remains V9.3.13. These screenshots have not been refreshed for V9.3.15. Images appear in **feature order**, with the main Music Library interface first and the launch screen last. The image filenames retain their original numbering.
+These are **authentic V9.3.12 UI screenshots**. The latest published GitHub Release is **V9.3.16**. These historical screenshots have not been refreshed for V9.3.16. Images appear in **feature order**, with the main Music Library interface first and the launch screen last. The image filenames retain their original numbering.
 
 ## 1. Main interface — Music Library
 
