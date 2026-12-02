@@ -1,6 +1,6 @@
 # Device compatibility and verification status
 
-This table documents device profiles in the published V9.3.13 series; V9.3.15 public distribution is being prepared and is not yet independently documented with a new physical-device test matrix. **A profile is not a certification that every feature works on every firmware or variant.**
+This table describes the existing device profiles as documented for the current **V9.3.16** public release. A new physical-device validation matrix for V9.3.16 has not been published. **A profile is not a certification that every feature works on every firmware or variant.**
 
 | Profile | Scope | Cautions |
 | --- | --- | --- |
@@ -24,7 +24,7 @@ The NW-HD5 firmware can create or regenerate additional TREE/GINF data files aft
 - **Operation tested:** named operation succeeded on a named real device, with a documented build and firmware.
 - **Regression verified:** the current release passed the same procedure again.
 
-The public project does not yet provide a complete model-by-model regression matrix for V9.3.15. Please report exact model, firmware, file formats, operation sequence and observed outcome when filing an issue.
+The public project does not yet provide a complete model-by-model regression matrix for V9.3.16. Please report exact model, firmware, file formats, operation sequence and observed outcome when filing an issue.
 
 ## Safety
 
